@@ -1,0 +1,31 @@
+# 1. Ignore everything by default
+/*
+
+# 2. Allow list for project roots
+!/Phase 1/
+!/SNN_Architecture_Update.pdf
+!.gitignore
+
+# 3. Vivado Project specific excludes (for Phase 1/SNN Phase 1)
+**/SNN Phase 1/.Xil/
+**/SNN Phase 1/*.cache/
+**/SNN Phase 1/*.hw/
+**/SNN Phase 1/*.ip_user_files/
+**/SNN Phase 1/*.runs/
+**/SNN Phase 1/*.sim/
+**/SNN Phase 1/*.ioplanning/
+**/SNN Phase 1/*.gen/
+**/SNN Phase 1/vivado.log
+**/SNN Phase 1/vivado.jou
+**/SNN Phase 1/*.backup.*
+
+# 4. Python dashboard & OS temp files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.ipynb_checkpoints/
+**/.venv/
+**/venv/
+**/.DS_Store
+Thumbs.db
